@@ -1,0 +1,1222 @@
+[
+ {
+  "slug": "claude-marketplaces",
+  "url": "https://claudemarketplaces.com/"
+ },
+ {
+  "slug": "anthropic",
+  "url": "https://www.anthropic.com/"
+ },
+ {
+  "slug": "claude",
+  "url": "https://claude.ai/"
+ },
+ {
+  "slug": "notion",
+  "url": "https://www.notion.so/"
+ },
+ {
+  "slug": "are-na",
+  "url": "https://www.are.na/"
+ },
+ {
+  "slug": "read-cv",
+  "url": "https://read.cv/"
+ },
+ {
+  "slug": "substack",
+  "url": "https://substack.com/"
+ },
+ {
+  "slug": "stripe-press",
+  "url": "https://press.stripe.com/"
+ },
+ {
+  "slug": "ia-writer",
+  "url": "https://ia.net/"
+ },
+ {
+  "slug": "craig-mod",
+  "url": "https://craigmod.com/"
+ },
+ {
+  "slug": "kinfolk",
+  "url": "https://www.kinfolk.com/"
+ },
+ {
+  "slug": "cereal-magazine",
+  "url": "https://readcereal.com/"
+ },
+ {
+  "slug": "its-nice-that",
+  "url": "https://www.itsnicethat.com/"
+ },
+ {
+  "slug": "daylight-computer",
+  "url": "https://daylightcomputer.com/"
+ },
+ {
+  "slug": "bear",
+  "url": "https://bear.app/"
+ },
+ {
+  "slug": "readymag",
+  "url": "https://readymag.com/"
+ },
+ {
+  "slug": "vercel",
+  "url": "https://vercel.com/"
+ },
+ {
+  "slug": "linear",
+  "url": "https://linear.app/"
+ },
+ {
+  "slug": "supabase",
+  "url": "https://supabase.com/"
+ },
+ {
+  "slug": "resend",
+  "url": "https://resend.com/"
+ },
+ {
+  "slug": "cal-com",
+  "url": "https://cal.com/"
+ },
+ {
+  "slug": "dub",
+  "url": "https://dub.co/"
+ },
+ {
+  "slug": "mintlify",
+  "url": "https://mintlify.com/"
+ },
+ {
+  "slug": "raycast",
+  "url": "https://www.raycast.com/"
+ },
+ {
+  "slug": "cursor",
+  "url": "https://www.cursor.com/"
+ },
+ {
+  "slug": "clerk",
+  "url": "https://clerk.com/"
+ },
+ {
+  "slug": "neon",
+  "url": "https://neon.tech/"
+ },
+ {
+  "slug": "turso",
+  "url": "https://turso.tech/"
+ },
+ {
+  "slug": "railway",
+  "url": "https://railway.app/"
+ },
+ {
+  "slug": "fly-io",
+  "url": "https://fly.io/"
+ },
+ {
+  "slug": "posthog",
+  "url": "https://posthog.com/"
+ },
+ {
+  "slug": "page-flows",
+  "url": "https://pageflows.com/"
+ },
+ {
+  "slug": "screenlane",
+  "url": "https://screenlane.com/"
+ },
+ {
+  "slug": "ui-sources",
+  "url": "https://www.uisources.com/"
+ },
+ {
+  "slug": "nicely-done",
+  "url": "https://nicelydone.club/"
+ },
+ {
+  "slug": "collect-ui",
+  "url": "https://collectui.com/"
+ },
+ {
+  "slug": "ui-garage",
+  "url": "https://uigarage.net/"
+ },
+ {
+  "slug": "landings",
+  "url": "https://landings.dev/"
+ },
+ {
+  "slug": "landingfolio",
+  "url": "https://www.landingfolio.com/"
+ },
+ {
+  "slug": "bento-grids",
+  "url": "https://bentogrids.com/"
+ },
+ {
+  "slug": "footer-design",
+  "url": "https://www.footer.design/"
+ },
+ {
+  "slug": "navbar-gallery",
+  "url": "https://www.navbar.gallery/"
+ },
+ {
+  "slug": "cta-gallery",
+  "url": "https://www.cta.gallery/"
+ },
+ {
+  "slug": "supahero",
+  "url": "https://supahero.io/"
+ },
+ {
+  "slug": "unsection",
+  "url": "https://www.unsection.com/"
+ },
+ {
+  "slug": "figma-community",
+  "url": "https://www.figma.com/community"
+ },
+ {
+  "slug": "untitled-ui",
+  "url": "https://www.untitledui.com/"
+ },
+ {
+  "slug": "shadcn-ui",
+  "url": "https://ui.shadcn.com/"
+ },
+ {
+  "slug": "radix-ui",
+  "url": "https://www.radix-ui.com/"
+ },
+ {
+  "slug": "aceternity-ui",
+  "url": "https://ui.aceternity.com/"
+ },
+ {
+  "slug": "magic-ui",
+  "url": "https://magicui.design/"
+ },
+ {
+  "slug": "21st-dev",
+  "url": "https://21st.dev/"
+ },
+ {
+  "slug": "uiverse",
+  "url": "https://uiverse.io/"
+ },
+ {
+  "slug": "float-ui",
+  "url": "https://floatui.com/"
+ },
+ {
+  "slug": "hyperui",
+  "url": "https://www.hyperui.dev/"
+ },
+ {
+  "slug": "github",
+  "url": "https://github.com/"
+ },
+ {
+  "slug": "openai",
+  "url": "https://openai.com/"
+ },
+ {
+  "slug": "perplexity",
+  "url": "https://www.perplexity.ai/"
+ },
+ {
+  "slug": "midjourney",
+  "url": "https://www.midjourney.com/"
+ },
+ {
+  "slug": "runway",
+  "url": "https://runwayml.com/"
+ },
+ {
+  "slug": "luma-labs",
+  "url": "https://lumalabs.ai/"
+ },
+ {
+  "slug": "elevenlabs",
+  "url": "https://elevenlabs.io/"
+ },
+ {
+  "slug": "mistral-ai",
+  "url": "https://mistral.ai/"
+ },
+ {
+  "slug": "xai",
+  "url": "https://x.ai/"
+ },
+ {
+  "slug": "planetscale",
+  "url": "https://planetscale.com/"
+ },
+ {
+  "slug": "upstash",
+  "url": "https://upstash.com/"
+ },
+ {
+  "slug": "tinybird",
+  "url": "https://www.tinybird.co/"
+ },
+ {
+  "slug": "axiom",
+  "url": "https://axiom.co/"
+ },
+ {
+  "slug": "trigger-dev",
+  "url": "https://trigger.dev/"
+ },
+ {
+  "slug": "inngest",
+  "url": "https://www.inngest.com/"
+ },
+ {
+  "slug": "grainient",
+  "url": "https://grainient.supply/"
+ },
+ {
+  "slug": "stripe",
+  "url": "https://stripe.com/"
+ },
+ {
+  "slug": "framer",
+  "url": "https://www.framer.com/"
+ },
+ {
+  "slug": "spline",
+  "url": "https://spline.design/"
+ },
+ {
+  "slug": "rive",
+  "url": "https://rive.app/"
+ },
+ {
+  "slug": "arc-browser",
+  "url": "https://arc.net/"
+ },
+ {
+  "slug": "reflect-notes",
+  "url": "https://reflect.app/"
+ },
+ {
+  "slug": "amie",
+  "url": "https://amie.so/"
+ },
+ {
+  "slug": "pitch",
+  "url": "https://pitch.com/"
+ },
+ {
+  "slug": "cosmos",
+  "url": "https://www.cosmos.so/"
+ },
+ {
+  "slug": "loom",
+  "url": "https://www.loom.com/"
+ },
+ {
+  "slug": "height",
+  "url": "https://height.app/"
+ },
+ {
+  "slug": "webflow",
+  "url": "https://webflow.com/"
+ },
+ {
+  "slug": "shadergradient",
+  "url": "https://www.shadergradient.co/"
+ },
+ {
+  "slug": "pattern-monster",
+  "url": "https://pattern.monster/"
+ },
+ {
+  "slug": "hero-patterns",
+  "url": "https://heropatterns.com/"
+ },
+ {
+  "slug": "bgjar",
+  "url": "https://bgjar.com/"
+ },
+ {
+  "slug": "haikei",
+  "url": "https://haikei.app/"
+ },
+ {
+  "slug": "svg-backgrounds",
+  "url": "https://www.svgbackgrounds.com/"
+ },
+ {
+  "slug": "magicpattern",
+  "url": "https://www.magicpattern.design/"
+ },
+ {
+  "slug": "cool-backgrounds",
+  "url": "https://coolbackgrounds.io/"
+ },
+ {
+  "slug": "mesh-gradients",
+  "url": "https://meshgradient.in/"
+ },
+ {
+  "slug": "gradient-hunt",
+  "url": "https://gradienthunt.com/"
+ },
+ {
+  "slug": "webgradients",
+  "url": "https://webgradients.com/"
+ },
+ {
+  "slug": "happy-hues",
+  "url": "https://www.happyhues.co/"
+ },
+ {
+  "slug": "coolors",
+  "url": "https://coolors.co/"
+ },
+ {
+  "slug": "khroma",
+  "url": "https://www.khroma.co/"
+ },
+ {
+  "slug": "adobe-color",
+  "url": "https://color.adobe.com/"
+ },
+ {
+  "slug": "lumisphere",
+  "url": "https://lumisphere.app/"
+ },
+ {
+  "slug": "meshsvg",
+  "url": "https://meshsvg.com/examples/"
+ },
+ {
+  "slug": "haikei-blog",
+  "url": "https://haikei.app/blog/"
+ },
+ {
+  "slug": "patternpad",
+  "url": "https://patternpad.com/"
+ },
+ {
+  "slug": "patterninja",
+  "url": "https://patterninja.com/"
+ },
+ {
+  "slug": "repper",
+  "url": "https://repper.app/"
+ },
+ {
+  "slug": "doodad-pattern-generator",
+  "url": "https://doodad.dev/pattern-generator/"
+ },
+ {
+  "slug": "css-pattern",
+  "url": "https://css-pattern.com/"
+ },
+ {
+  "slug": "magicpattern-css-patterns",
+  "url": "https://www.magicpattern.design/tools/css-backgrounds"
+ },
+ {
+  "slug": "gradient-style",
+  "url": "https://gradient.style/"
+ },
+ {
+  "slug": "gradienta",
+  "url": "https://gradienta.io/"
+ },
+ {
+  "slug": "coolors-gradient-maker",
+  "url": "https://coolors.co/gradient-maker"
+ },
+ {
+  "slug": "get-waves",
+  "url": "https://getwaves.io/"
+ },
+ {
+  "slug": "blobmaker",
+  "url": "https://www.blobmaker.app/"
+ },
+ {
+  "slug": "wicked-backgrounds",
+  "url": "https://wickedbackgrounds.com/"
+ },
+ {
+  "slug": "apple",
+  "url": "https://www.apple.com/"
+ },
+ {
+  "slug": "craft",
+  "url": "https://www.craft.do/"
+ },
+ {
+  "slug": "cultured-code-things",
+  "url": "https://culturedcode.com/"
+ },
+ {
+  "slug": "flexibits-fantastical",
+  "url": "https://flexibits.com/"
+ },
+ {
+  "slug": "cleanshot-x",
+  "url": "https://cleanshot.com/"
+ },
+ {
+  "slug": "screen-studio",
+  "url": "https://www.screen.studio/"
+ },
+ {
+  "slug": "superhuman",
+  "url": "https://superhuman.com/"
+ },
+ {
+  "slug": "sketch",
+  "url": "https://www.sketch.com/"
+ },
+ {
+  "slug": "penpot",
+  "url": "https://penpot.app/"
+ },
+ {
+  "slug": "the-browser-company",
+  "url": "https://thebrowser.company/"
+ },
+ {
+  "slug": "figma",
+  "url": "https://www.figma.com/"
+ },
+ {
+  "slug": "glassmorphism",
+  "url": "https://glassmorphism.com/"
+ },
+ {
+  "slug": "neumorphism",
+  "url": "https://neumorphism.io/"
+ },
+ {
+  "slug": "aesop",
+  "url": "https://www.aesop.com/"
+ },
+ {
+  "slug": "le-labo",
+  "url": "https://www.lelabofragrances.com/"
+ },
+ {
+  "slug": "muji",
+  "url": "https://www.muji.com/"
+ },
+ {
+  "slug": "fellow-products",
+  "url": "https://fellowproducts.com/"
+ },
+ {
+  "slug": "vitsoe",
+  "url": "https://www.vitsoe.com/"
+ },
+ {
+  "slug": "hay",
+  "url": "https://hay.dk/"
+ },
+ {
+  "slug": "rimowa",
+  "url": "https://www.rimowa.com/"
+ },
+ {
+  "slug": "bang-olufsen",
+  "url": "https://www.bang-olufsen.com/"
+ },
+ {
+  "slug": "polestar",
+  "url": "https://www.polestar.com/"
+ },
+ {
+  "slug": "rivian",
+  "url": "https://rivian.com/"
+ },
+ {
+  "slug": "oatly",
+  "url": "https://www.oatly.com/"
+ },
+ {
+  "slug": "patagonia",
+  "url": "https://www.patagonia.com/"
+ },
+ {
+  "slug": "allbirds",
+  "url": "https://www.allbirds.com/"
+ },
+ {
+  "slug": "texturelabs",
+  "url": "https://texturelabs.org/"
+ },
+ {
+  "slug": "transparent-textures",
+  "url": "https://www.transparenttextures.com/"
+ },
+ {
+  "slug": "unsplash",
+  "url": "https://unsplash.com/"
+ },
+ {
+  "slug": "pexels",
+  "url": "https://www.pexels.com/"
+ },
+ {
+  "slug": "textures-com",
+  "url": "https://www.textures.com/"
+ },
+ {
+  "slug": "poly-haven",
+  "url": "https://polyhaven.com/"
+ },
+ {
+  "slug": "ambientcg",
+  "url": "https://ambientcg.com/"
+ },
+ {
+  "slug": "share-textures",
+  "url": "https://www.sharetextures.com/"
+ },
+ {
+  "slug": "3dtextures",
+  "url": "https://3dtextures.me/"
+ },
+ {
+  "slug": "quixel-megascans",
+  "url": "https://quixel.com/megascans"
+ },
+ {
+  "slug": "neri-oxman",
+  "url": "https://oxman.com/"
+ },
+ {
+  "slug": "dezeen",
+  "url": "https://www.dezeen.com/"
+ },
+ {
+  "slug": "hdri-haven-poly-haven",
+  "url": "https://polyhaven.com/hdris"
+ },
+ {
+  "slug": "unsplash-textures",
+  "url": "https://unsplash.com/s/photos/texture"
+ },
+ {
+  "slug": "pexels-textures",
+  "url": "https://www.pexels.com/search/textures/"
+ },
+ {
+  "slug": "rawpixel",
+  "url": "https://www.rawpixel.com/"
+ },
+ {
+  "slug": "nasa-images",
+  "url": "https://images.nasa.gov/"
+ },
+ {
+  "slug": "wikimedia-commons",
+  "url": "https://commons.wikimedia.org/"
+ },
+ {
+  "slug": "poolsuite",
+  "url": "https://poolsuite.net/"
+ },
+ {
+  "slug": "teenage-engineering",
+  "url": "https://teenage.engineering/"
+ },
+ {
+  "slug": "playdate",
+  "url": "https://play.date/"
+ },
+ {
+  "slug": "nothing-tech",
+  "url": "https://nothing.tech/"
+ },
+ {
+  "slug": "gumroad",
+  "url": "https://gumroad.com/"
+ },
+ {
+  "slug": "replit",
+  "url": "https://replit.com/"
+ },
+ {
+  "slug": "itch-io",
+  "url": "https://itch.io/"
+ },
+ {
+  "slug": "neocities",
+  "url": "https://neocities.org/"
+ },
+ {
+  "slug": "brutalist-websites",
+  "url": "https://brutalistwebsites.com/"
+ },
+ {
+  "slug": "hoverstat-es",
+  "url": "https://www.hoverstat.es/"
+ },
+ {
+  "slug": "cargo",
+  "url": "https://cargo.site/"
+ },
+ {
+  "slug": "persona",
+  "url": "https://withpersona.com/"
+ },
+ {
+  "slug": "zed",
+  "url": "https://zed.dev/"
+ },
+ {
+  "slug": "warp",
+  "url": "https://www.warp.dev/"
+ },
+ {
+  "slug": "the-dieline",
+  "url": "https://thedieline.com/"
+ },
+ {
+  "slug": "packaging-of-the-world",
+  "url": "https://packagingoftheworld.com/"
+ },
+ {
+  "slug": "aiga-eye-on-design",
+  "url": "https://eyeondesign.aiga.org/"
+ },
+ {
+  "slug": "creative-boom",
+  "url": "https://www.creativeboom.com/"
+ },
+ {
+  "slug": "design-made-in-japan",
+  "url": "https://designmadeinjapan.com/"
+ },
+ {
+  "slug": "public-domain-review",
+  "url": "https://publicdomainreview.org/"
+ },
+ {
+  "slug": "internet-archive",
+  "url": "https://archive.org/"
+ },
+ {
+  "slug": "the-met-open-access",
+  "url": "https://www.metmuseum.org/art/collection"
+ },
+ {
+  "slug": "rijksmuseum-collection",
+  "url": "https://www.rijksmuseum.nl/en/collection"
+ },
+ {
+  "slug": "smithsonian-open-access",
+  "url": "https://www.si.edu/openaccess"
+ },
+ {
+  "slug": "lusion",
+  "url": "https://lusion.co/"
+ },
+ {
+  "slug": "three-js",
+  "url": "https://threejs.org/"
+ },
+ {
+  "slug": "unicorn-studio",
+  "url": "https://www.unicorn.studio/"
+ },
+ {
+  "slug": "mesh-gradient",
+  "url": "https://meshgradient.com/"
+ },
+ {
+  "slug": "rauno-freiberg",
+  "url": "https://rauno.me/"
+ },
+ {
+  "slug": "emil-kowalski",
+  "url": "https://emilkowal.ski/"
+ },
+ {
+  "slug": "paco-coursey",
+  "url": "https://paco.me/"
+ },
+ {
+  "slug": "joshwcomeau",
+  "url": "https://www.joshwcomeau.com/"
+ },
+ {
+  "slug": "codrops",
+  "url": "https://tympanus.net/codrops/"
+ },
+ {
+  "slug": "codepen",
+  "url": "https://codepen.io/"
+ },
+ {
+  "slug": "the-fwa",
+  "url": "https://thefwa.com/"
+ },
+ {
+  "slug": "awwwards",
+  "url": "https://www.awwwards.com/"
+ },
+ {
+  "slug": "creative-coding-club",
+  "url": "https://www.creativecodingclub.com/"
+ },
+ {
+  "slug": "css-tricks",
+  "url": "https://css-tricks.com/"
+ },
+ {
+  "slug": "scroll-shaders",
+  "url": "https://scrollshaders.com/"
+ },
+ {
+  "slug": "shadertoy",
+  "url": "https://www.shadertoy.com/"
+ },
+ {
+  "slug": "the-book-of-shaders",
+  "url": "https://thebookofshaders.com/"
+ },
+ {
+  "slug": "webgl-samples",
+  "url": "https://webglsamples.org/"
+ },
+ {
+  "slug": "p5-js",
+  "url": "https://p5js.org/"
+ },
+ {
+  "slug": "openprocessing",
+  "url": "https://openprocessing.org/"
+ },
+ {
+  "slug": "generative-artistry",
+  "url": "https://generativeartistry.com/"
+ },
+ {
+  "slug": "cables-gl",
+  "url": "https://cables.gl/"
+ },
+ {
+  "slug": "hydra",
+  "url": "https://hydra.ojack.xyz/"
+ },
+ {
+  "slug": "turbulence",
+  "url": "https://wwwtyro.net/2016/10/22/2D-space.html"
+ },
+ {
+  "slug": "onformative",
+  "url": "https://onformative.com/"
+ },
+ {
+  "slug": "field",
+  "url": "https://field.io/"
+ },
+ {
+  "slug": "universal-everything",
+  "url": "https://universaleverything.com/"
+ },
+ {
+  "slug": "lottiefiles",
+  "url": "https://lottiefiles.com/"
+ },
+ {
+  "slug": "gsap",
+  "url": "https://gsap.com/"
+ },
+ {
+  "slug": "awwwards-collections",
+  "url": "https://www.awwwards.com/collections/"
+ },
+ {
+  "slug": "design-spells",
+  "url": "https://designspells.com/"
+ },
+ {
+  "slug": "epic-easing",
+  "url": "https://epiceasing.com/"
+ },
+ {
+  "slug": "motion-dev",
+  "url": "https://motion.dev/"
+ },
+ {
+  "slug": "blob-animation",
+  "url": "https://www.blobanimation.com/"
+ },
+ {
+  "slug": "svgator",
+  "url": "https://www.svgator.com/"
+ },
+ {
+  "slug": "jitter",
+  "url": "https://jitter.video/"
+ },
+ {
+  "slug": "rive-community",
+  "url": "https://rive.app/community/"
+ },
+ {
+  "slug": "pentagram",
+  "url": "https://www.pentagram.com/"
+ },
+ {
+  "slug": "studio-feixen",
+  "url": "https://www.studiofeixen.ch/"
+ },
+ {
+  "slug": "bakken-baeck",
+  "url": "https://bakkenbaeck.com/"
+ },
+ {
+  "slug": "instrument",
+  "url": "https://www.instrument.com/"
+ },
+ {
+  "slug": "basic-dept",
+  "url": "https://www.basicagency.com/"
+ },
+ {
+  "slug": "locomotive",
+  "url": "https://locomotive.ca/"
+ },
+ {
+  "slug": "obys-agency",
+  "url": "https://obys.agency/"
+ },
+ {
+  "slug": "zajno",
+  "url": "https://zajno.com/"
+ },
+ {
+  "slug": "cuberto",
+  "url": "https://cuberto.com/"
+ },
+ {
+  "slug": "fantasy",
+  "url": "https://fantasy.co/"
+ },
+ {
+  "slug": "work-co",
+  "url": "https://work.co/"
+ },
+ {
+  "slug": "metalab",
+  "url": "https://www.metalab.com/"
+ },
+ {
+  "slug": "active-theory",
+  "url": "https://activetheory.net/"
+ },
+ {
+  "slug": "collins",
+  "url": "https://www.wearecollins.com/"
+ },
+ {
+  "slug": "basement-studio",
+  "url": "https://basement.studio/"
+ },
+ {
+  "slug": "fonts-in-use",
+  "url": "https://fontsinuse.com/"
+ },
+ {
+  "slug": "typewolf",
+  "url": "https://www.typewolf.com/"
+ },
+ {
+  "slug": "google-fonts",
+  "url": "https://fonts.google.com/"
+ },
+ {
+  "slug": "fontshare",
+  "url": "https://www.fontshare.com/"
+ },
+ {
+  "slug": "velvetyne",
+  "url": "https://velvetyne.fr/"
+ },
+ {
+  "slug": "future-fonts",
+  "url": "https://www.futurefonts.xyz/"
+ },
+ {
+  "slug": "type-foundry-directory",
+  "url": "https://typefoundry.directory/"
+ },
+ {
+  "slug": "koto",
+  "url": "https://koto.studio/"
+ },
+ {
+  "slug": "porto-rocha",
+  "url": "https://portorocha.com/"
+ },
+ {
+  "slug": "mucho",
+  "url": "https://mucho.com/"
+ },
+ {
+  "slug": "order",
+  "url": "https://order.design/"
+ },
+ {
+  "slug": "studio-dumbar",
+  "url": "https://studiodumbar.com/"
+ },
+ {
+  "slug": "bp-o",
+  "url": "https://bpando.org/"
+ },
+ {
+  "slug": "brand-new",
+  "url": "https://www.underconsideration.com/brandnew/"
+ },
+ {
+  "slug": "the-brand-identity",
+  "url": "https://the-brandidentity.com/"
+ },
+ {
+  "slug": "japanese-typography",
+  "url": "https://japanesetypography.org/"
+ },
+ {
+  "slug": "sketchfab",
+  "url": "https://sketchfab.com/"
+ },
+ {
+  "slug": "resn",
+  "url": "https://resn.co.nz/"
+ },
+ {
+  "slug": "immersive-garden",
+  "url": "https://immersive-g.com/"
+ },
+ {
+  "slug": "unit9",
+  "url": "https://unit9.com/"
+ },
+ {
+  "slug": "media-monks",
+  "url": "https://www.monks.com/"
+ },
+ {
+  "slug": "hello-monday",
+  "url": "https://www.hellomonday.com/"
+ },
+ {
+  "slug": "dogstudio",
+  "url": "https://dogstudio.co/"
+ },
+ {
+  "slug": "build-in-amsterdam",
+  "url": "https://www.buildinamsterdam.com/"
+ },
+ {
+  "slug": "resn-archive",
+  "url": "https://resn.co.nz/work/"
+ },
+ {
+  "slug": "studio-freight",
+  "url": "https://www.studiofreight.com/"
+ },
+ {
+  "slug": "ueno",
+  "url": "https://ueno.co/"
+ },
+ {
+  "slug": "manvsmachine",
+  "url": "https://mvsm.com/"
+ },
+ {
+  "slug": "builders-club",
+  "url": "https://builders.club/"
+ },
+ {
+  "slug": "futuredeluxe",
+  "url": "https://futuredeluxe.com/"
+ },
+ {
+  "slug": "spline-community",
+  "url": "https://community.spline.design/"
+ },
+ {
+  "slug": "sketchfab-store",
+  "url": "https://sketchfab.com/3d-models"
+ },
+ {
+  "slug": "cgtrader",
+  "url": "https://www.cgtrader.com/"
+ },
+ {
+  "slug": "blender-artists",
+  "url": "https://blenderartists.org/"
+ },
+ {
+  "slug": "blenderkit",
+  "url": "https://www.blenderkit.com/"
+ },
+ {
+  "slug": "godly-website",
+  "url": "https://godly.website/"
+ },
+ {
+  "slug": "minimal-gallery",
+  "url": "https://minimal.gallery/"
+ },
+ {
+  "slug": "siteinspire",
+  "url": "https://www.siteinspire.com/"
+ },
+ {
+  "slug": "awwwards-texture",
+  "url": "https://www.awwwards.com/websites/texture/"
+ },
+ {
+  "slug": "land-book",
+  "url": "https://land-book.com/"
+ },
+ {
+  "slug": "curated-design",
+  "url": "https://www.curated.design/"
+ },
+ {
+  "slug": "lapa-ninja",
+  "url": "https://www.lapa.ninja/"
+ },
+ {
+  "slug": "one-page-love",
+  "url": "https://onepagelove.com/"
+ },
+ {
+  "slug": "httpster",
+  "url": "https://httpster.net/"
+ },
+ {
+  "slug": "dark-design",
+  "url": "https://www.dark.design/"
+ },
+ {
+  "slug": "refero-design",
+  "url": "https://refero.design/"
+ },
+ {
+  "slug": "mobbin",
+  "url": "https://mobbin.com/"
+ },
+ {
+  "slug": "maxibestof",
+  "url": "https://maxibestof.one/"
+ },
+ {
+  "slug": "dead-simple-sites",
+  "url": "https://deadsimplesites.com/"
+ },
+ {
+  "slug": "savee",
+  "url": "https://savee.it/"
+ },
+ {
+  "slug": "layers-to",
+  "url": "https://layers.to/"
+ },
+ {
+  "slug": "saas-landing-page",
+  "url": "https://saaslandingpage.com/"
+ },
+ {
+  "slug": "subtle-patterns",
+  "url": "https://www.toptal.com/designers/subtlepatterns/"
+ },
+ {
+  "slug": "css-design-awards",
+  "url": "https://www.cssdesignawards.com/"
+ },
+ {
+  "slug": "recent-design",
+  "url": "https://recent.design/"
+ },
+ {
+  "slug": "best-website-gallery",
+  "url": "https://bestwebsite.gallery/"
+ },
+ {
+  "slug": "webdesign-inspiration",
+  "url": "https://www.webdesign-inspiration.com/"
+ },
+ {
+  "slug": "web-archive",
+  "url": "https://webarchive.online/"
+ },
+ {
+  "slug": "mossaique",
+  "url": "https://mossaique.com/inspiration"
+ },
+ {
+  "slug": "dribbble",
+  "url": "https://dribbble.com/"
+ },
+ {
+  "slug": "behance",
+  "url": "https://www.behance.net/"
+ },
+ {
+  "slug": "pinterest",
+  "url": "https://www.pinterest.com/"
+ },
+ {
+  "slug": "muzli",
+  "url": "https://muz.li/"
+ },
+ {
+  "slug": "artstation",
+  "url": "https://www.artstation.com/"
+ },
+ {
+  "slug": "webflow-showcase",
+  "url": "https://webflow.com/made-in-webflow"
+ },
+ {
+  "slug": "awwwards-academy",
+  "url": "https://www.awwwards.com/academy/"
+ },
+ {
+  "slug": "smashing-magazine",
+  "url": "https://www.smashingmagazine.com/"
+ },
+ {
+  "slug": "mdn-web-docs",
+  "url": "https://developer.mozilla.org/"
+ },
+ {
+  "slug": "web-dev",
+  "url": "https://web.dev/"
+ },
+ {
+  "slug": "frontend-mentor",
+  "url": "https://www.frontendmentor.io/"
+ },
+ {
+  "slug": "css-design-awards-wotd",
+  "url": "https://www.cssdesignawards.com/wotd/"
+ },
+ {
+  "slug": "awwwards-honorable-mentions",
+  "url": "https://www.awwwards.com/websites/"
+ }
+]

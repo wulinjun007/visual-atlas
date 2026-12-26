@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Roboto Variable"; font-weight: 100 900; src: url("../assets/fonts/roboto-latin.woff2") format("woff2-variations"); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative;
+    font-family: "Roboto Variable", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    color: #f4f7ff;
+    background:
+      radial-gradient(ellipse 68% 52% at 68% 78%, rgba(37, 99, 235, 0.34), transparent 68%),
+      radial-gradient(ellipse 42% 50% at 22% 0%, rgba(79, 139, 255, 0.2), transparent 70%),
+      radial-gradient(ellipse 32% 36% at 96% 8%, rgba(142, 123, 255, 0.2), transparent 70%),
+      linear-gradient(165deg, #06080f 0%, #080b16 52%, #0b1430 100%);
+  }
+  .stars { position: absolute; inset: 0; opacity: .75;
+    background-image: radial-gradient(rgba(190, 214, 255, .7) 1px, transparent 1.2px), radial-gradient(rgba(255,255,255,.5) 1.2px, transparent 1.5px);
+    background-size: 53px 47px, 97px 83px; background-position: 7px 11px, 31px 19px;
+    -webkit-mask-image: linear-gradient(180deg, #000, rgba(0,0,0,.35) 76%, transparent); mask-image: linear-gradient(180deg, #000, rgba(0,0,0,.35) 76%, transparent);
+  }
+  .planet { position: absolute; left: 50%; top: 68%; width: 1480px; height: 1480px; transform: translateX(-50%); border-radius: 50%;
+    background-color: rgba(7, 12, 28, .72);
+    background-image: radial-gradient(rgba(147, 197, 253, .62) 1.4px, transparent 1.7px);
+    background-size: 24px 24px;
+    border-top: 2px solid rgba(191, 219, 254, .88);
+    box-shadow: 0 -2px 34px rgba(96, 165, 250, .7), 0 -44px 120px rgba(37, 99, 235, .34);
+    -webkit-mask-image: radial-gradient(ellipse 56% 40% at 50% 0%, #000 0%, rgba(0,0,0,.72) 38%, transparent 74%);
+    mask-image: radial-gradient(ellipse 56% 40% at 50% 0%, #000 0%, rgba(0,0,0,.72) 38%, transparent 74%);
+  }
+  .wrap { position: relative; z-index: 2; height: 100%; padding: 50px 58px 46px; display: flex; flex-direction: column; }
+  .top { display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand img { width: 44px; height: 44px; border-radius: 50%; }
+  .brand strong { display: block; font-size: 18px; font-weight: 760; letter-spacing: .2em; }
+  .brand small { display: block; margin-top: 3px; font-size: 9.5px; font-weight: 600; letter-spacing: .2em; color: #8fa4cb; }
+  .pill { display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 13px; border-radius: 999px; border: 1px solid rgba(255,255,255,.16); background: rgba(10,14,26,.58); font-size: 11.5px; font-weight: 600; color: #d6e3fb; letter-spacing: .04em; }
+  .pill i { width: 7px; height: 7px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 0 4px rgba(74,222,128,.16); }
+  .main { flex: 1; display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; gap: 20px; padding-top: 6px; }
+  h1 { font-size: 48px; font-weight: 620; line-height: 1.22; letter-spacing: -.035em; text-wrap: balance; }
+  h1 span { display: block; }
+  h1 em { font-style: normal; color: #8fa6cf; }
+  p { margin-top: 18px; max-width: 530px; font-size: 15px; line-height: 1.75; color: #a9b9d6; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; max-width: 560px; }
+  .tags span { display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,.12); background: rgba(12,16,30,.52); font-size: 10.5px; font-weight: 550; color: #c7d6f2; }
+  .tags i { width: 5px; height: 5px; border-radius: 50%; background: var(--c, #7c93ff); }
+  .shots { position: relative; height: 330px; }
+  .shot { position: absolute; width: 294px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,.22); background: #0e1320; box-shadow: 0 26px 60px -22px rgba(0,0,0,.85); }
+  .shot .bar { height: 18px; display: flex; align-items: center; gap: 4px; padding: 0 8px; background: rgba(14,18,30,.94); border-bottom: 1px solid rgba(255,255,255,.1); }
+  .shot .bar i { width: 5px; height: 5px; border-radius: 50%; background: #ff6b6b; } .shot .bar i:nth-child(2) { background: #f5b942; } .shot .bar i:nth-child(3) { background: #39c97d; }
+  .shot img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top center; }
+  .shot--a { right: 156px; top: 6px; transform: rotate(-5deg); z-index: 2; }
+  .shot--b { right: 2px; top: 100px; transform: rotate(4deg); z-index: 3; }
+  .shot--c { right: 76px; top: 184px; transform: rotate(-1.5deg); z-index: 4; }
+  .stats { display: flex; align-items: flex-end; gap: 34px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.12); }
+  .stat b { display: block; font-size: 28px; font-weight: 720; letter-spacing: -.03em; line-height: 1; color: #fff; }
+  .stat span { display: block; margin-top: 7px; font-size: 10px; font-weight: 600; letter-spacing: .13em; color: #8fa4cb; }
+  .url { margin-left: auto; text-align: right; font-family: ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 600; letter-spacing: .04em; color: #dce8ff; }
+  .url small { display: block; margin-top: 5px; font-size: 9px; font-weight: 600; letter-spacing: .18em; color: #7e93ba; }
+</style>
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="planet"></div>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <img src="../assets/img/logo.svg" alt="">
+        <div><strong>VISUAL ATLAS</strong><small>GLOBAL VISUAL FIELD GUIDE</small></div>
+      </div>
+      <div class="pill"><i></i>2026.12 更新 · 305 个精品网站 · 12 个视觉星区</div>
+    </div>
+    <div class="main">
+      <div>
+        <h1><span>把全球视觉精品，</span><em>收进一面可以逛的展墙。</em></h1>
+        <p>纸感编辑、点阵蓝图、暗黑微光、噪点渐变、磨砂玻璃、材质肌理、复古印刷、着色器、动效、字体品牌、工作室与灵感母库。多数条目配真实截图或官方预览，其余以原创封面如实标注。</p>
+        <div class="tags">
+          <span><i style="--c:#D89A6A"></i>纸感编辑</span><span><i style="--c:#4F8BFF"></i>点阵蓝图</span><span><i style="--c:#7C93FF"></i>暗黑微光</span><span><i style="--c:#F0729A"></i>噪点渐变</span><span><i style="--c:#58C4E8"></i>磨砂玻璃</span><span><i style="--c:#8E7BFF"></i>着色器</span>
+        </div>
+      </div>
+      <div class="shots">
+        <div class="shot shot--a"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/shots/kinfolk.webp" alt=""></div>
+        <div class="shot shot--b"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/shots/linear.webp" alt=""></div>
+        <div class="shot shot--c"><div class="bar"><i></i><i></i><i></i></div><img src="../assets/shots/stripe-press.webp" alt=""></div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>305</b><span>精选视觉网站</span></div>
+      <div class="stat"><b>12</b><span>视觉星区</span></div>
+      <div class="stat"><b>121</b><span>细分风格</span></div>
+      <div class="stat"><b>38</b><span>双索引收录</span></div>
+      <div class="url">wulinjun007.github.io/visual-atlas/<small>CURATED BY VISUAL ATLAS</small></div>
+    </div>
+  </div>
+</body>
+</html>

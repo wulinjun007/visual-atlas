@@ -1,0 +1,1442 @@
+[
+ {
+  "id": 1,
+  "name": "Claude Marketplaces",
+  "url": "https://claudemarketplaces.com/",
+  "category": "warm-paper",
+  "textureType": "暖纸微网格 + 陶土点缀",
+  "tone": "Light",
+  "region": "美国",
+  "description": "本图鉴灵感原点：以米白暖纸底色搭配极细微网格与人文衬线排版，克制而极具编辑部质感。"
+ },
+ {
+  "id": 2,
+  "name": "Anthropic",
+  "url": "https://www.anthropic.com/",
+  "category": "warm-paper",
+  "textureType": "羊皮纸底色 + 炭黑墨韵",
+  "tone": "Light",
+  "region": "美国",
+  "description": "AI 领域人文美学的标杆，用温润的米色调取代冰冷科技蓝，营造如哲学典籍般的阅读氛围。"
+ },
+ {
+  "id": 3,
+  "name": "Claude.ai",
+  "url": "https://claude.ai/",
+  "category": "warm-paper",
+  "textureType": "柔纸肌理 + 极简留白",
+  "tone": "Mixed",
+  "region": "美国",
+  "description": "对话界面的纸感典范，微妙的暖灰层次让长时间文字交互毫无视觉疲劳。"
+ },
+ {
+  "id": 4,
+  "name": "Notion",
+  "url": "https://www.notion.so/",
+  "category": "warm-paper",
+  "textureType": "素描纸感 + 线条插画",
+  "tone": "Light",
+  "region": "美国",
+  "description": "以经典文具与纸张为隐喻，用干净的暖白底色与手绘黑白线条构建亲和力极强的数字工作台。"
+ },
+ {
+  "id": 5,
+  "name": "Are.na",
+  "url": "https://www.are.na/",
+  "category": "warm-paper",
+  "textureType": "档案卡片 + 素纸网格",
+  "tone": "Light",
+  "region": "美国",
+  "description": "创意人的灵感档案馆，克制的浅灰纸质卡片与均匀留白让内容本身成为主角。"
+ },
+ {
+  "id": 6,
+  "name": "Read.cv",
+  "url": "https://read.cv/",
+  "category": "warm-paper",
+  "textureType": "轻纸简历 + 极细分隔线",
+  "tone": "Mixed",
+  "region": "美国",
+  "description": "设计师社区的排版教科书，背景温和通透，配合细腻的灰阶线条呈现高级杂志感。"
+ },
+ {
+  "id": 7,
+  "name": "Substack",
+  "url": "https://substack.com/",
+  "category": "warm-paper",
+  "textureType": "报刊纸感 + 暖橙强调",
+  "tone": "Light",
+  "region": "美国",
+  "description": "独立出版物平台，将传统纸媒的沉浸式阅读体验无缝迁移到网页端。"
+ },
+ {
+  "id": 8,
+  "name": "Stripe Press",
+  "url": "https://press.stripe.com/",
+  "category": "warm-paper",
+  "textureType": "精装书脊 + 触感纸纹",
+  "tone": "Light",
+  "region": "美国",
+  "description": "将实体精装书的压纹、纸张纤维与光影直接搬上网页，是数字出版设计的巅峰之一。"
+ },
+ {
+  "id": 9,
+  "name": "iA Writer",
+  "url": "https://ia.net/",
+  "category": "warm-paper",
+  "textureType": "等宽稿纸 + 瑞士极简",
+  "tone": "Light",
+  "region": "瑞士/日本",
+  "description": "专注写作体验的极致代表，淡蓝光标与素净纸底交织出令人沉静的专注力场。"
+ },
+ {
+  "id": 10,
+  "name": "Craig Mod",
+  "url": "https://craigmod.com/",
+  "category": "warm-paper",
+  "textureType": "徒步手记 + 暖纸排版",
+  "tone": "Light",
+  "region": "日本/美国",
+  "description": "作家与书籍设计师的个人站点，背景如手工和纸般温润，图文比例堪称完美。"
+ },
+ {
+  "id": 11,
+  "name": "Kinfolk",
+  "url": "https://www.kinfolk.com/",
+  "category": "warm-paper",
+  "textureType": "慢生活画册 + 柔白纸底",
+  "tone": "Light",
+  "region": "丹麦",
+  "description": "北欧慢生活杂志官网，大面积暖白留白与克制衬线体传递出宁静优雅的纸本气息。"
+ },
+ {
+  "id": 12,
+  "name": "Cereal Magazine",
+  "url": "https://readcereal.com/",
+  "category": "warm-paper",
+  "textureType": "艺术画册 + 象牙纸色",
+  "tone": "Light",
+  "region": "英国",
+  "description": "以极简建筑与旅行摄影闻名，背景采用低饱和象牙纸色，凸显静谧的高级感。"
+ },
+ {
+  "id": 13,
+  "name": "It’s Nice That",
+  "url": "https://www.itsnicethat.com/",
+  "category": "warm-paper",
+  "textureType": "编辑部网格 + 印刷质感",
+  "tone": "Light",
+  "region": "英国",
+  "description": "全球顶级创意艺术媒体，用利落的编辑网格与纸媒式留白承载海量视觉作品。"
+ },
+ {
+  "id": 14,
+  "name": "Daylight Computer",
+  "url": "https://daylightcomputer.com/",
+  "category": "warm-paper",
+  "textureType": "类纸墨水屏 + 阳光暖调",
+  "tone": "Light",
+  "region": "美国",
+  "description": "主打护眼类纸平板的官网，网页本身就模拟了阳光下真实纸张的温暖与无眩光质感。"
+ },
+ {
+  "id": 15,
+  "name": "Bear App",
+  "url": "https://bear.app/",
+  "category": "warm-paper",
+  "textureType": "柔和笔记纸 + 朱红点缀",
+  "tone": "Mixed",
+  "region": "意大利",
+  "description": "精致的 Markdown 笔记应用官网，柔和的纸质背景与红白配色极具意式优雅。"
+ },
+ {
+  "id": 16,
+  "name": "Vercel",
+  "url": "https://vercel.com/",
+  "category": "dot-grid",
+  "textureType": "十字坐标 + 极细工程线",
+  "tone": "Mixed",
+  "region": "美国",
+  "description": "现代开发者美学定义者，用精准的十字准星与 1px 虚线网格构建出极具秩序感的工程画布。"
+ },
+ {
+  "id": 17,
+  "name": "Linear",
+  "url": "https://linear.app/",
+  "category": "dot-grid",
+  "textureType": "精密微网格 + 金属光泽",
+  "tone": "Dark",
+  "region": "美国/芬兰",
+  "description": "软件工艺的代名词，暗底上的微弱网格与精准光晕将工具软件雕琢成精密仪器。"
+ },
+ {
+  "id": 18,
+  "name": "Supabase",
+  "url": "https://supabase.com/",
+  "category": "dot-grid",
+  "textureType": "点阵矩阵 + 翡翠微光",
+  "tone": "Dark",
+  "region": "新加坡/美国",
+  "description": "开源后端平台，深色点阵背景搭配标志性翠绿光晕，兼具极客硬核感与清爽层次。"
+ },
+ {
+  "id": 19,
+  "name": "Resend",
+  "url": "https://resend.com/",
+  "category": "dot-grid",
+  "textureType": "极简点阵 + 魔方光影",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "开发者邮件 API，以极度克制的点阵背景衬托 3D 金属质感元素，细节无可挑剔。"
+ },
+ {
+  "id": 20,
+  "name": "Cal.com",
+  "url": "https://cal.com/",
+  "category": "dot-grid",
+  "textureType": "方格纸网格 + 黑白对比",
+  "tone": "Light",
+  "region": "美国",
+  "description": "开源日程调度工具，浅灰方格纸背景让模块化卡片清晰悬浮，极具现代 SaaS 美感。"
+ },
+ {
+  "id": 21,
+  "name": "Dub.co",
+  "url": "https://dub.co/",
+  "category": "dot-grid",
+  "textureType": "浅色微网格 + 柔彩晕染",
+  "tone": "Light",
+  "region": "美国",
+  "description": "新一代短链与归因平台，在干净的工程网格之上叠加轻盈的柔和渐变，清爽耐看。"
+ },
+ {
+  "id": 22,
+  "name": "Mintlify",
+  "url": "https://mintlify.com/",
+  "category": "dot-grid",
+  "textureType": "文档蓝图 + 薄荷光晕",
+  "tone": "Mixed",
+  "region": "美国",
+  "description": "现代化技术文档引擎，背景网格清晰划分信息层级，阅读体验极为流畅。"
+ },
+ {
+  "id": 23,
+  "name": "Raycast",
+  "url": "https://www.raycast.com/",
+  "category": "dot-grid",
+  "textureType": "暗黑微点 + 霓虹红光",
+  "tone": "Dark",
+  "region": "英国",
+  "description": "macOS 效率神器官网，深邃暗底上的微点阵与红蓝光效带来强烈的速度感与精准度。"
+ },
+ {
+  "id": 24,
+  "name": "Cursor",
+  "url": "https://www.cursor.com/",
+  "category": "dot-grid",
+  "textureType": "代码网格 + 极简科技感",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "AI 代码编辑器标杆，背景干净利落，以微妙的网格线条聚焦于核心代码交互演示。"
+ },
+ {
+  "id": 25,
+  "name": "Clerk",
+  "url": "https://clerk.com/",
+  "category": "dot-grid",
+  "textureType": "点阵卡片 + 蓝紫微光",
+  "tone": "Light",
+  "region": "美国",
+  "description": "身份认证组件库，将点阵纹理融入每一个交互演示卡片的背景中，层次分明。"
+ },
+ {
+  "id": 26,
+  "name": "Neon",
+  "url": "https://neon.tech/",
+  "category": "dot-grid",
+  "textureType": "数据库蓝图 + 荧光绿线",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "Serverless Postgres 官网，深黑背景上的精细线条与荧光绿点缀充满未来基础设施气息。"
+ },
+ {
+  "id": 27,
+  "name": "Turso",
+  "url": "https://turso.tech/",
+  "category": "dot-grid",
+  "textureType": "青色网格 + 边缘节点感",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "边缘数据库平台，用细腻的青绿色网格与几何线条直观表达全球分布式架构。"
+ },
+ {
+  "id": 28,
+  "name": "Railway",
+  "url": "https://railway.app/",
+  "category": "dot-grid",
+  "textureType": "深紫点阵 + 轨道连线",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "云部署平台，将基础设施拓扑图与深色点阵背景融为一体，视觉语言高度统一。"
+ },
+ {
+  "id": 29,
+  "name": "Fly.io",
+  "url": "https://fly.io/",
+  "category": "dot-grid",
+  "textureType": "复古蓝图 + 手绘插画",
+  "tone": "Light",
+  "region": "美国",
+  "description": "独树一帜的云平台，在浅色网格纸上结合复古版画风插图，打破千篇一律的科技风。"
+ },
+ {
+  "id": 30,
+  "name": "PostHog",
+  "url": "https://posthog.com/",
+  "category": "dot-grid",
+  "textureType": "米黄方格纸 + 拟物桌面",
+  "tone": "Light",
+  "region": "英国/美国",
+  "description": "产品分析平台，以暖米色工程方格纸为底，搭配趣味刺猬插画，辨识度极高。"
+ },
+ {
+  "id": 31,
+  "name": "Grainient",
+  "url": "https://grainient.supply/",
+  "category": "film-noise",
+  "textureType": "高颗粒噪点 + 霓虹渐变",
+  "tone": "Dark",
+  "region": "全球",
+  "description": "专注噪点渐变素材的设计站点，本身就是胶片颗粒与柔和流体渐变结合的绝佳范本。"
+ },
+ {
+  "id": 32,
+  "name": "Stripe",
+  "url": "https://stripe.com/",
+  "category": "film-noise",
+  "textureType": "丝滑网格渐变 + 微颗粒",
+  "tone": "Light",
+  "region": "美国/爱尔兰",
+  "description": "网页流体渐变的开山鼻祖，WebGL 动态彩带与干净白底网格的结合至今仍是行业标杆。"
+ },
+ {
+  "id": 33,
+  "name": "Framer",
+  "url": "https://www.framer.com/",
+  "category": "film-noise",
+  "textureType": "暗调噪点 + 极光光斑",
+  "tone": "Dark",
+  "region": "荷兰",
+  "description": "顶级无代码建站工具，深邃背景中融入细腻的胶片噪点与柔和光晕，凸显设计感。"
+ },
+ {
+  "id": 34,
+  "name": "Spline",
+  "url": "https://spline.design/",
+  "category": "film-noise",
+  "textureType": "柔和弥散光 + 3D 质感",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "浏览器端 3D 设计工具，背景采用低饱和度弥散光晕，完美衬托悬浮的 3D 交互模型。"
+ },
+ {
+  "id": 35,
+  "name": "Rive",
+  "url": "https://rive.app/",
+  "category": "film-noise",
+  "textureType": "暗黑噪点 + 动效聚焦",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "交互式矢量动画引擎，细腻的暗色颗粒背景让高帧率交互动画更加鲜明立体。"
+ },
+ {
+  "id": 36,
+  "name": "Arc Browser",
+  "url": "https://arc.net/",
+  "category": "film-noise",
+  "textureType": "胶片颗粒 + 暖色涂鸦",
+  "tone": "Light",
+  "region": "美国",
+  "description": "充满生命力的浏览器官网，将粗糙胶片颗粒、柔和渐变与手绘贴纸融为一炉。"
+ },
+ {
+  "id": 37,
+  "name": "Reflect Notes",
+  "url": "https://reflect.app/",
+  "category": "film-noise",
+  "textureType": "深紫星尘 + 胶片微粒",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "知识图谱笔记应用，深邃紫黑背景上漂浮着微弱星尘与噪点，宛如静谧的思维宇宙。"
+ },
+ {
+  "id": 38,
+  "name": "Amie",
+  "url": "https://amie.so/",
+  "category": "film-noise",
+  "textureType": "糖果柔光 + 轻盈颗粒",
+  "tone": "Light",
+  "region": "德国",
+  "description": "备受喜爱的快乐日程工具，以清甜的柔和渐变与细腻卡片阴影传递愉悦感。"
+ },
+ {
+  "id": 39,
+  "name": "Pitch",
+  "url": "https://pitch.com/",
+  "category": "film-noise",
+  "textureType": "多巴胺渐变 + 纸感卡片",
+  "tone": "Light",
+  "region": "德国",
+  "description": "现代演示文稿工具，大胆而克制的渐变背景搭配高对比度排版，充满创意活力。"
+ },
+ {
+  "id": 40,
+  "name": "Cosmos",
+  "url": "https://www.cosmos.so/",
+  "category": "film-noise",
+  "textureType": "电影感暗调 + 柔焦颗粒",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "设计师的新一代 Pinterest，深沉的电影质感背景让每一张灵感图都熠熠生辉。"
+ },
+ {
+  "id": 41,
+  "name": "Loom",
+  "url": "https://www.loom.com/",
+  "category": "film-noise",
+  "textureType": "薰衣草柔光 + 干净留白",
+  "tone": "Light",
+  "region": "美国",
+  "description": "异步视频协作工具，以柔和的蓝紫色光晕背景软化科技产品的冰冷感。"
+ },
+ {
+  "id": 42,
+  "name": "Height",
+  "url": "https://height.app/",
+  "category": "film-noise",
+  "textureType": "丝绒暗底 + 霓虹微粒",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "自动化项目管理工具，丝绒般的暗色背景与柔和彩色光晕极具高级质感。"
+ },
+ {
+  "id": 43,
+  "name": "Webflow",
+  "url": "https://webflow.com/",
+  "category": "film-noise",
+  "textureType": "深空蓝黑 + 微妙噪点",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "可视化开发平台，通过克制的噪点背景与精准网格线展现出专业级设计工具的厚重感。"
+ },
+ {
+  "id": 44,
+  "name": "ShaderGradient",
+  "url": "https://www.shadergradient.co/",
+  "category": "film-noise",
+  "textureType": "实时着色器 + 胶片颗粒",
+  "tone": "Mixed",
+  "region": "韩国",
+  "description": "专为设计师打造的 3D 噪点渐变生成器，网页本身即是一场令人沉醉的动态色彩实验。"
+ },
+ {
+  "id": 45,
+  "name": "GitHub",
+  "url": "https://github.com/",
+  "category": "dark-carbon",
+  "textureType": "深空微光 + 极客网格",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "全球开发者大本营，标志性的深空暗底与紫绿环境微光已成为暗黑模式设计的经典范式。"
+ },
+ {
+  "id": 46,
+  "name": "OpenAI",
+  "url": "https://openai.com/",
+  "category": "dark-carbon",
+  "textureType": "纯黑画布 + 氛围光影",
+  "tone": "Mixed",
+  "region": "美国",
+  "description": "极致的留白与高对比度暗黑画布，通过微妙的视觉纹理与动态艺术图传递前沿探索感。"
+ },
+ {
+  "id": 47,
+  "name": "Perplexity",
+  "url": "https://www.perplexity.ai/",
+  "category": "dark-carbon",
+  "textureType": "静谧深青 + 极简线条",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "AI 搜索引擎，深邃的青黑色背景降低了长时间阅读的眼部压力，冷静而理性。"
+ },
+ {
+  "id": 48,
+  "name": "Midjourney",
+  "url": "https://www.midjourney.com/",
+  "category": "dark-carbon",
+  "textureType": "暗黑终端 + 字符纹理",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "极具神秘感的暗黑实验风格，字符动画与深色背景交织出独特的赛博诗意。"
+ },
+ {
+  "id": 49,
+  "name": "Runway",
+  "url": "https://runwayml.com/",
+  "category": "dark-carbon",
+  "textureType": "影院暗黑 + 胶片微光",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "AI 视频生成先驱，如电影调色室般的深黑背景让生成的影像作品极具冲击力。"
+ },
+ {
+  "id": 50,
+  "name": "Luma Labs",
+  "url": "https://lumalabs.ai/",
+  "category": "dark-carbon",
+  "textureType": "深空光晕 + 光学折射",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "Dream Machine 出品方，暗黑背景中的柔和光学微光展现出 3D 与视频生成的未来感。"
+ },
+ {
+  "id": 51,
+  "name": "ElevenLabs",
+  "url": "https://elevenlabs.io/",
+  "category": "dark-carbon",
+  "textureType": "声波微纹 + 深灰质感",
+  "tone": "Mixed",
+  "region": "英国/波兰",
+  "description": "AI 语音合成领军者，克制的黑白灰纹理与细腻声波视觉化相得益彰。"
+ },
+ {
+  "id": 52,
+  "name": "Mistral AI",
+  "url": "https://mistral.ai/",
+  "category": "dark-carbon",
+  "textureType": "暖暗像素 + 火焰橙点缀",
+  "tone": "Mixed",
+  "region": "法国",
+  "description": "欧洲开源大模型代表，将法式复古像素感与现代暗黑网格巧妙融合。"
+ },
+ {
+  "id": 53,
+  "name": "xAI",
+  "url": "https://x.ai/",
+  "category": "dark-carbon",
+  "textureType": "宇宙深黑 + 星际微尘",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "极度克制的纯黑深空质感，搭配微弱的星光与斜向光束，充满硬核科幻张力。"
+ },
+ {
+  "id": 54,
+  "name": "PlanetScale",
+  "url": "https://planetscale.com/",
+  "category": "dark-carbon",
+  "textureType": "碳纤网格 + 暖橙高光",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "分布式数据库平台，暗黑网格底纹与高饱和度暖橙细节形成强烈视觉焦点。"
+ },
+ {
+  "id": 55,
+  "name": "Upstash",
+  "url": "https://upstash.com/",
+  "category": "dark-carbon",
+  "textureType": "暗黑点阵 + 翡翠射线",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "Serverless 数据平台，深色微纹理背景搭配极细的翡翠绿光线，轻盈且富有科技感。"
+ },
+ {
+  "id": 56,
+  "name": "Tinybird",
+  "url": "https://www.tinybird.co/",
+  "category": "dark-carbon",
+  "textureType": "暗黑数据栅格 + 荧光绿",
+  "tone": "Dark",
+  "region": "西班牙",
+  "description": "实时数据分析引擎，以极具秩序感的暗黑栅格背景凸显毫秒级数据流的速度感。"
+ },
+ {
+  "id": 57,
+  "name": "Axiom",
+  "url": "https://axiom.co/",
+  "category": "dark-carbon",
+  "textureType": "碳黑纹理 + 蓝紫微光",
+  "tone": "Dark",
+  "region": "英国",
+  "description": "日志与可观测性平台，深邃碳黑底色上的微弱边界光让复杂数据仪表盘清晰可读。"
+ },
+ {
+  "id": 58,
+  "name": "Trigger.dev",
+  "url": "https://trigger.dev/",
+  "category": "dark-carbon",
+  "textureType": "暗黑工程网格 + 荧光绿",
+  "tone": "Dark",
+  "region": "英国",
+  "description": "后台任务开发框架，精致的暗色微网格与终端风格卡片完美契合开发者审美。"
+ },
+ {
+  "id": 59,
+  "name": "Inngest",
+  "url": "https://www.inngest.com/",
+  "category": "dark-carbon",
+  "textureType": "暗炭底纹 + 柔和蓝光",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "事件驱动工作流引擎，通过细腻的暗黑微纹理与节点连线展现清晰的系统架构。"
+ },
+ {
+  "id": 60,
+  "name": "Poolsuite",
+  "url": "https://poolsuite.net/",
+  "category": "halftone",
+  "textureType": "复古 Mac OS + 棕榈暖纹",
+  "tone": "Light",
+  "region": "英国/美国",
+  "description": "复古像素美学的神级作品，将 80 年代夏日泳池氛围与经典桌面抖动纹理完美复刻。"
+ },
+ {
+  "id": 61,
+  "name": "Teenage Engineering",
+  "url": "https://teenage.engineering/",
+  "category": "halftone",
+  "textureType": "工业说明书 + 网格印刷",
+  "tone": "Light",
+  "region": "瑞典",
+  "description": "瑞典硬件设计传奇，网页如精密的工业设计图纸与电子合成器面板，触感十足。"
+ },
+ {
+  "id": 62,
+  "name": "Playdate",
+  "url": "https://play.date/",
+  "category": "halftone",
+  "textureType": "1-bit 抖动网点 + 亮黄",
+  "tone": "Light",
+  "region": "美国",
+  "description": "摇把掌机官网，大量运用 1-bit 黑白像素抖动（Dithering）纹理，复古又俏皮。"
+ },
+ {
+  "id": 63,
+  "name": "Nothing Tech",
+  "url": "https://nothing.tech/",
+  "category": "halftone",
+  "textureType": "点阵字体 + 透明工业风",
+  "tone": "Light",
+  "region": "英国",
+  "description": "将标志性的点阵像素美学贯彻到整个网页背景与排版，极具未来复古工业质感。"
+ },
+ {
+  "id": 64,
+  "name": "Gumroad",
+  "url": "https://gumroad.com/",
+  "category": "halftone",
+  "textureType": "新粗野主义 + 印刷波点",
+  "tone": "Light",
+  "region": "美国",
+  "description": "创作者电商平台，高饱和撞色、粗黑描边与复古印刷网点带来强烈的波普视觉冲击。"
+ },
+ {
+  "id": 65,
+  "name": "Replit",
+  "url": "https://replit.com/",
+  "category": "halftone",
+  "textureType": "极客网格 + 像素徽章",
+  "tone": "Mixed",
+  "region": "美国",
+  "description": "在线编程协作平台，干净的工程网格中点缀复古像素图标，兼具亲和力与极客味。"
+ },
+ {
+  "id": 66,
+  "name": "itch.io",
+  "url": "https://itch.io/",
+  "category": "halftone",
+  "textureType": "独立游戏市集 + 像素肌理",
+  "tone": "Light",
+  "region": "美国",
+  "description": "全球独立游戏大本营，质朴的网格布局与丰富的像素艺术作品构成独特的复古生态。"
+ },
+ {
+  "id": 67,
+  "name": "Neocities",
+  "url": "https://neocities.org/",
+  "category": "halftone",
+  "textureType": "Web 1.0 复古 + 拼贴肌理",
+  "tone": "Light",
+  "region": "美国",
+  "description": "致敬早期互联网自由精神的托管平台，充满怀旧像素图案与手工感纹理。"
+ },
+ {
+  "id": 68,
+  "name": "Brutalist Websites",
+  "url": "https://brutalistwebsites.com/",
+  "category": "halftone",
+  "textureType": "粗野主义 + 原生印刷感",
+  "tone": "Light",
+  "region": "瑞士",
+  "description": "全球粗野主义网页设计档案馆，摒弃多余装饰，用最原始的网格与字体制造张力。"
+ },
+ {
+  "id": 69,
+  "name": "Hoverstat.es",
+  "url": "https://www.hoverstat.es/",
+  "category": "halftone",
+  "textureType": "实验先锋 + 复古抖动",
+  "tone": "Light",
+  "region": "英国",
+  "description": "专注收录实验性交互与另类美学的策展网站，常能发现极具创意的网点与噪点实验。"
+ },
+ {
+  "id": 70,
+  "name": "Cargo",
+  "url": "https://cargo.site/",
+  "category": "halftone",
+  "textureType": "先锋画廊 + 极简粗野",
+  "tone": "Mixed",
+  "region": "美国",
+  "description": "艺术家与设计师最爱的建站工具，官网本身充满了前卫的网格切割与实验性纹理。"
+ },
+ {
+  "id": 71,
+  "name": "Persona",
+  "url": "https://withpersona.com/",
+  "category": "halftone",
+  "textureType": "版画半调网点 + 温暖米白",
+  "tone": "Light",
+  "region": "美国",
+  "description": "身份验证 SaaS，巧妙使用复古半调网点插图与温润米白底色，赋予安全产品人文温度。"
+ },
+ {
+  "id": 72,
+  "name": "Zed",
+  "url": "https://zed.dev/",
+  "category": "halftone",
+  "textureType": "蓝图点阵 + 复古等宽",
+  "tone": "Light",
+  "region": "美国",
+  "description": "高性能代码编辑器，浅色纸质点阵背景与复古蓝线勾勒出令人耳目一新的极客美学。"
+ },
+ {
+  "id": 73,
+  "name": "Warp",
+  "url": "https://www.warp.dev/",
+  "category": "halftone",
+  "textureType": "终端像素网格 + 暗调光晕",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "现代 Rust 终端官网，将经典命令行像素元素与现代暗黑渐变纹理无缝融合。"
+ },
+ {
+  "id": 74,
+  "name": "Pentagram",
+  "url": "https://www.pentagram.com/",
+  "category": "swiss-grid",
+  "textureType": "纯白瑞士网格 + 极简排版",
+  "tone": "Light",
+  "region": "英国/美国",
+  "description": "全球最负盛名的设计事务所，用教科书般的瑞士国际主义网格承载百年级品牌作品。"
+ },
+ {
+  "id": 75,
+  "name": "Studio Feixen",
+  "url": "https://www.studiofeixen.ch/",
+  "category": "swiss-grid",
+  "textureType": "动态瑞士网格 + 实验字体",
+  "tone": "Light",
+  "region": "瑞士",
+  "description": "来自瑞士的鬼才工作室，将严谨的网格系统玩出极具幽默感与节奏感的动态交互。"
+ },
+ {
+  "id": 76,
+  "name": "Bakken & Bæck",
+  "url": "https://bakkenbaeck.com/",
+  "category": "swiss-grid",
+  "textureType": "北欧极简网格 + 细腻留白",
+  "tone": "Light",
+  "region": "挪威",
+  "description": "欧洲顶级数字产品工作室，干净的建筑感线条与充沛留白让每个案例都如艺术展品。"
+ },
+ {
+  "id": 77,
+  "name": "Instrument",
+  "url": "https://www.instrument.com/",
+  "category": "swiss-grid",
+  "textureType": "建筑比例线 + 黑白张力",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "波特兰知名品牌与数字代理商，精准的网格节奏与高对比度排版展现出极强的专业气场。"
+ },
+ {
+  "id": 78,
+  "name": "BASIC/DEPT",
+  "url": "https://www.basicagency.com/",
+  "category": "swiss-grid",
+  "textureType": "极细分割线 + 暖粉/炭黑",
+  "tone": "Light",
+  "region": "美国",
+  "description": "以极度克制的建筑线条和流畅的滚动节奏闻名，色彩与留白拿捏得恰到好处。"
+ },
+ {
+  "id": 79,
+  "name": "Locomotive",
+  "url": "https://locomotive.ca/",
+  "category": "swiss-grid",
+  "textureType": "平滑滚动 + 瑞士编排",
+  "tone": "Light",
+  "region": "加拿大",
+  "description": "知名平滑滚动引擎缔造者，网页以极细线条与大气的瑞士排版定义数字机构标杆。"
+ },
+ {
+  "id": 80,
+  "name": "Obys Agency",
+  "url": "https://obys.agency/",
+  "category": "swiss-grid",
+  "textureType": "黄金比例网格 + 暗调质感",
+  "tone": "Dark",
+  "region": "乌克兰",
+  "description": "屡获 Awwwards 大奖的网格大师，甚至专门推出了《Grids》互动指南致敬网格美学。"
+ },
+ {
+  "id": 81,
+  "name": "Zajno",
+  "url": "https://zajno.com/",
+  "category": "swiss-grid",
+  "textureType": "建筑细线 + 纸感留白",
+  "tone": "Light",
+  "region": "美国",
+  "description": "极具个性的数字设计工作室，用利落的网格线框与微妙动效营造出高级画廊氛围。"
+ },
+ {
+  "id": 82,
+  "name": "Cuberto",
+  "url": "https://cuberto.com/",
+  "category": "swiss-grid",
+  "textureType": "极简白底 + 流体微交互",
+  "tone": "Light",
+  "region": "全球",
+  "description": "以丝滑微交互著称，极度纯净的网格背景让每一个光标跟随与磁吸动效成为视觉焦点。"
+ },
+ {
+  "id": 83,
+  "name": "Fantasy",
+  "url": "https://fantasy.co/",
+  "category": "swiss-grid",
+  "textureType": "电影感网格 + 未来界面",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "专为科技巨头打造未来概念 UI 的工作室，官网以宏大的网格构图展现工业级水准。"
+ },
+ {
+  "id": 84,
+  "name": "Work & Co",
+  "url": "https://work.co/",
+  "category": "swiss-grid",
+  "textureType": "极简黑白网格 + 零冗余",
+  "tone": "Light",
+  "region": "美国",
+  "description": "极度自信的极简主义，用最纯粹的黑白网格与直白排版直接展示世界级数字产品。"
+ },
+ {
+  "id": 85,
+  "name": "MetaLab",
+  "url": "https://www.metalab.com/",
+  "category": "swiss-grid",
+  "textureType": "编辑网格 + 温润灰调",
+  "tone": "Light",
+  "region": "加拿大",
+  "description": "Slack 等知名产品背后的设计团队，官网以舒展的网格与温和灰调传递成熟稳重感。"
+ },
+ {
+  "id": 86,
+  "name": "Active Theory",
+  "url": "https://activetheory.net/",
+  "category": "swiss-grid",
+  "textureType": "暗黑建筑网格 + 实时渲染",
+  "tone": "Dark",
+  "region": "美国/荷兰",
+  "description": "将严谨的网格界面与前沿 WebGL 暗黑视觉融合，极具未来数字建筑感。"
+ },
+ {
+  "id": 87,
+  "name": "COLLINS",
+  "url": "https://www.wearecollins.com/",
+  "category": "swiss-grid",
+  "textureType": "纽约杂志网格 + 印刷张力",
+  "tone": "Light",
+  "region": "美国",
+  "description": "顶级品牌转型机构，网页如同一本充满戏剧张力的纽约当代设计年鉴。"
+ },
+ {
+  "id": 88,
+  "name": "basement.studio",
+  "url": "https://basement.studio/",
+  "category": "swiss-grid",
+  "textureType": "工业暗黑网格 + 荧光橙",
+  "tone": "Dark",
+  "region": "阿根廷",
+  "description": "Vercel 御用合作伙伴，将硬核工业网格、粗体排版与街头潮流感完美结合。"
+ },
+ {
+  "id": 89,
+  "name": "Aesop",
+  "url": "https://www.aesop.com/",
+  "category": "organic-linen",
+  "textureType": "暖沙石感 + 植物药典风",
+  "tone": "Light",
+  "region": "澳大利亚",
+  "description": "有机材质网页设计的绝对天花板，温润的米沙底色与琥珀棕排版散发着宁静的草本气息。"
+ },
+ {
+  "id": 90,
+  "name": "Le Labo",
+  "url": "https://www.lelabofragrances.com/",
+  "category": "organic-linen",
+  "textureType": "做旧牛皮纸 + 打字机标签",
+  "tone": "Light",
+  "region": "美国",
+  "description": "手工香水品牌，网页完美还原了实验室复古纸质标签、斑驳肌理与等宽打字机美学。"
+ },
+ {
+  "id": 91,
+  "name": "MUJI",
+  "url": "https://www.muji.com/",
+  "category": "organic-linen",
+  "textureType": "原浆纸感 + 素雅留白",
+  "tone": "Light",
+  "region": "日本",
+  "description": "无印良品官网，如再生原浆纸般质朴柔和的底色，传递出“刚刚好”的东方生活美学。"
+ },
+ {
+  "id": 92,
+  "name": "Fellow Products",
+  "url": "https://fellowproducts.com/",
+  "category": "organic-linen",
+  "textureType": "哑光陶瓷 + 暖灰肌理",
+  "tone": "Light",
+  "region": "美国",
+  "description": "精品咖啡器具品牌，背景呈现如哑光陶瓷与手冲滤纸般的细腻触感，高级而克制。"
+ },
+ {
+  "id": 93,
+  "name": "Vitsœ",
+  "url": "https://www.vitsoe.com/",
+  "category": "organic-linen",
+  "textureType": "包豪斯素纸 + 永恒极简",
+  "tone": "Light",
+  "region": "英国/德国",
+  "description": "Dieter Rams 家具品牌，网页如一张永不过时的德系工业设计说明书，纯粹且耐看。"
+ },
+ {
+  "id": 94,
+  "name": "HAY",
+  "url": "https://hay.dk/",
+  "category": "organic-linen",
+  "textureType": "丹麦织物色板 + 柔和白底",
+  "tone": "Light",
+  "region": "丹麦",
+  "description": "北欧家居设计代表，干净的画廊底色与丰富的材质色块交织出温暖的现代生活感。"
+ },
+ {
+  "id": 95,
+  "name": "RIMOWA",
+  "url": "https://www.rimowa.com/",
+  "category": "organic-linen",
+  "textureType": "阳极氧化铝 + 沟槽纹理",
+  "tone": "Light",
+  "region": "德国",
+  "description": "将经典的铝镁合金沟槽纹理转化为极简奢华的网页节奏，冷峻中带着精致工艺感。"
+ },
+ {
+  "id": 96,
+  "name": "Bang & Olufsen",
+  "url": "https://www.bang-olufsen.com/",
+  "category": "organic-linen",
+  "textureType": "拉丝金属 + 橡木织物感",
+  "tone": "Mixed",
+  "region": "丹麦",
+  "description": "顶级声学品牌，通过温润的米灰与深邃炭黑交替，映射出铝材、织物与橡木的奢华触感。"
+ },
+ {
+  "id": 97,
+  "name": "Polestar",
+  "url": "https://www.polestar.com/",
+  "category": "organic-linen",
+  "textureType": "极简矿石灰 + 精密标注",
+  "tone": "Light",
+  "region": "瑞典",
+  "description": "北欧纯电汽车品牌，冷淡的矿石灰底色与精准的工业参数标注展现出极致的极简主义。"
+ },
+ {
+  "id": 98,
+  "name": "Rivian",
+  "url": "https://rivian.com/",
+  "category": "organic-linen",
+  "textureType": "大地苔藓绿 + 户外质感",
+  "tone": "Light",
+  "region": "美国",
+  "description": "电动越野品牌，用充满自然呼吸感的大地色系与柔和暖白背景传递户外探索精神。"
+ },
+ {
+  "id": 99,
+  "name": "Oatly",
+  "url": "https://www.oatly.com/",
+  "category": "organic-linen",
+  "textureType": "环保纸盒 + 手绘涂鸦",
+  "tone": "Light",
+  "region": "瑞典",
+  "description": "燕麦奶品牌，将环保纸盒的粗糙肌理与叛逆手写体直接转化为极具个性的网页语言。"
+ },
+ {
+  "id": 100,
+  "name": "Patagonia",
+  "url": "https://www.patagonia.com/",
+  "category": "organic-linen",
+  "textureType": "粗粝户外纸感 + 纪实摄影",
+  "tone": "Light",
+  "region": "美国",
+  "description": "环保户外标杆，质朴的纸感底色与真实自然摄影结合，毫无浮华装饰，真诚有力。"
+ },
+ {
+  "id": 101,
+  "name": "Allbirds",
+  "url": "https://www.allbirds.com/",
+  "category": "organic-linen",
+  "textureType": "美利奴羊毛柔感 + 暖灰",
+  "tone": "Light",
+  "region": "新西兰/美国",
+  "description": "环保鞋履品牌，柔和的暖灰背景与圆润排版让人仿佛能触摸到天然羊毛的松软。"
+ },
+ {
+  "id": 102,
+  "name": "Lusion",
+  "url": "https://lusion.co/",
+  "category": "shader-aurora",
+  "textureType": "实时 WebGL 流体 + 液态金属",
+  "tone": "Dark",
+  "region": "英国",
+  "description": "全球最具影响力的创意开发工作室之一，实时物理流体与着色器背景令人叹为观止。"
+ },
+ {
+  "id": 103,
+  "name": "Three.js",
+  "url": "https://threejs.org/",
+  "category": "shader-aurora",
+  "textureType": "3D 实时渲染画廊",
+  "tone": "Light",
+  "region": "全球",
+  "description": "Web 3D 图形库官网，汇聚了全球最前沿的着色器、粒子与流体背景实验案例。"
+ },
+ {
+  "id": 104,
+  "name": "Unicorn Studio",
+  "url": "https://www.unicorn.studio/",
+  "category": "shader-aurora",
+  "textureType": "无代码 WebGL 流体背景",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "专为网页设计师打造的 WebGL 特效工具，官网本身展示了极具质感的光学与流体着色器。"
+ },
+ {
+  "id": 105,
+  "name": "Mesh Gradient",
+  "url": "https://meshgradient.com/",
+  "category": "shader-aurora",
+  "textureType": "多点网格极光流体",
+  "tone": "Light",
+  "region": "全球",
+  "description": "经典的网格渐变生成与展示站点，流畅的色彩融合为现代网页背景提供了无限灵感。"
+ },
+ {
+  "id": 106,
+  "name": "Rauno Freiberg",
+  "url": "https://rauno.me/",
+  "category": "shader-aurora",
+  "textureType": "微交互工艺 + 细腻光影",
+  "tone": "Dark",
+  "region": "爱沙尼亚",
+  "description": "Vercel 交互设计大神的个人站，充满令人拍案叫绝的物理动效、微纹理与细节彩蛋。"
+ },
+ {
+  "id": 107,
+  "name": "Emil Kowalski",
+  "url": "https://emilkowal.ski/",
+  "category": "shader-aurora",
+  "textureType": "丝滑微动效 + 极简纸感",
+  "tone": "Light",
+  "region": "波兰",
+  "description": "Sonner / Vaul 作者个人站，以极简克制的背景衬托出丝滑无比的现代网页动效哲学。"
+ },
+ {
+  "id": 108,
+  "name": "Paco Coursey",
+  "url": "https://paco.me/",
+  "category": "shader-aurora",
+  "textureType": "暗调极简 + 精致微纹理",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "极简主义开发者个人站的典范，微妙的灰阶层次与排版节奏令人赏心悦目。"
+ },
+ {
+  "id": 109,
+  "name": "Josh W. Comeau",
+  "url": "https://www.joshwcomeau.com/",
+  "category": "shader-aurora",
+  "textureType": "波浪渐变 + 互动 CSS 艺术",
+  "tone": "Mixed",
+  "region": "加拿大",
+  "description": "前端 CSS 教育大师，网站充满了富有温度的渐变背景、SVG 波浪与趣味微交互。"
+ },
+ {
+  "id": 110,
+  "name": "Codrops",
+  "url": "https://tympanus.net/codrops/",
+  "category": "shader-aurora",
+  "textureType": "前沿着色器与网格实验",
+  "tone": "Light",
+  "region": "葡萄牙/全球",
+  "description": "全球最具创意的前端实验室，持续输出最前沿的 WebGL 纹理、噪点与排版动效教程。"
+ },
+ {
+  "id": 111,
+  "name": "CodePen",
+  "url": "https://codepen.io/",
+  "category": "shader-aurora",
+  "textureType": "暗黑代码画布 + 创意社区",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "前端创意编程社区，海量纯 CSS 与 GLSL 着色器背景动画的发源地。"
+ },
+ {
+  "id": 112,
+  "name": "The FWA",
+  "url": "https://thefwa.com/",
+  "category": "shader-aurora",
+  "textureType": "先锋数字艺术画廊",
+  "tone": "Dark",
+  "region": "英国",
+  "description": "历史最悠久的网页创意奖项平台，专注发掘突破浏览器极限的 3D 与着色器体验。"
+ },
+ {
+  "id": 113,
+  "name": "Awwwards",
+  "url": "https://www.awwwards.com/",
+  "category": "shader-aurora",
+  "textureType": "全球顶尖网页设计大赏",
+  "tone": "Light",
+  "region": "西班牙/全球",
+  "description": "网页设计界的奥斯卡，每日精选全球最具创新纹理、排版与交互的顶级网站。"
+ },
+ {
+  "id": 114,
+  "name": "Creative Coding Club",
+  "url": "https://www.creativecodingclub.com/",
+  "category": "shader-aurora",
+  "textureType": "GSAP 动效 + 活力色彩",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "专注网页动效与创意编程的教学站点，展示了丰富的动态背景与滚动叙事技巧。"
+ },
+ {
+  "id": 115,
+  "name": "CSS-Tricks",
+  "url": "https://css-tricks.com/",
+  "category": "shader-aurora",
+  "textureType": "暗黑波普 + 暖橙渐变",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "经典前端知识库，以极具辨识度的暗黑底色与高饱和渐变卡片闻名业界。"
+ },
+ {
+  "id": 116,
+  "name": "Apple",
+  "url": "https://www.apple.com/",
+  "category": "frosted-mesh",
+  "textureType": "空间毛玻璃 + 光学材质",
+  "tone": "Mixed",
+  "region": "美国",
+  "description": "毛玻璃（Glassmorphism）与空间界面设计的终极教科书，光影折射与层次感无出其右。"
+ },
+ {
+  "id": 117,
+  "name": "Craft",
+  "url": "https://www.craft.do/",
+  "category": "frosted-mesh",
+  "textureType": "柔焦磨砂 + 纸质卡片",
+  "tone": "Light",
+  "region": "匈牙利",
+  "description": "荣获 Apple 设计奖的文档应用，将磨砂玻璃、柔和光晕与精致文档排版完美结合。"
+ },
+ {
+  "id": 118,
+  "name": "Cultured Code (Things)",
+  "url": "https://culturedcode.com/",
+  "category": "frosted-mesh",
+  "textureType": "清透光影 + 极简留白",
+  "tone": "Light",
+  "region": "德国",
+  "description": "Things 3 官网，如清晨阳光洒在磨砂玻璃上的清透感，是苹果生态软件美学的典范。"
+ },
+ {
+  "id": 119,
+  "name": "Flexibits (Fantastical)",
+  "url": "https://flexibits.com/",
+  "category": "frosted-mesh",
+  "textureType": "柔彩毛玻璃 + 立体图标",
+  "tone": "Light",
+  "region": "美国",
+  "description": "精致的 macOS/iOS 效率套件官网，丰富的景深模糊与柔和玻璃质感极具亲和力。"
+ },
+ {
+  "id": 120,
+  "name": "CleanShot X",
+  "url": "https://cleanshot.com/",
+  "category": "frosted-mesh",
+  "textureType": "壁纸渐变 + 悬浮玻璃窗",
+  "tone": "Light",
+  "region": "波兰",
+  "description": "截图工具标杆，官网巧妙运用柔美壁纸渐变作为底层纹理，凸显磨砂界面悬浮感。"
+ },
+ {
+  "id": 121,
+  "name": "Screen Studio",
+  "url": "https://www.screen.studio/",
+  "category": "frosted-mesh",
+  "textureType": "暗调磨砂 + 聚光灯渐变",
+  "tone": "Dark",
+  "region": "波兰",
+  "description": "高颜值录屏软件官网，深邃背景上的磨砂玻璃卡片与丝滑镜头缩放展示令人过目难忘。"
+ },
+ {
+  "id": 122,
+  "name": "Superhuman",
+  "url": "https://superhuman.com/",
+  "category": "frosted-mesh",
+  "textureType": "暗黑光学折射 + 极速流光",
+  "tone": "Dark",
+  "region": "美国",
+  "description": "高端邮件客户端，通过冷峻的光学玻璃折射与暗色微光营造出奢华与极速的体验感。"
+ },
+ {
+  "id": 123,
+  "name": "Sketch",
+  "url": "https://www.sketch.com/",
+  "category": "frosted-mesh",
+  "textureType": "晶莹折射 + 柔白画布",
+  "tone": "Light",
+  "region": "荷兰",
+  "description": "经典 macOS 设计工具，以通透的钻石光学折射与干净的原生磨砂质感保持独特魅力。"
+ },
+ {
+  "id": 124,
+  "name": "Penpot",
+  "url": "https://penpot.app/",
+  "category": "frosted-mesh",
+  "textureType": "柔和网格 + 透明图层感",
+  "tone": "Light",
+  "region": "西班牙",
+  "description": "开源设计协作平台，用轻盈的半透明卡片与几何色彩块传达开放协作的设计理念。"
+ },
+ {
+  "id": 125,
+  "name": "The Browser Company",
+  "url": "https://thebrowser.company/",
+  "category": "frosted-mesh",
+  "textureType": "暖光弥散 + 胶片质感",
+  "tone": "Light",
+  "region": "美国",
+  "description": "Arc 背后的团队官网，融合了柔和的光学晕染、手写批注与极具温度的叙事氛围。"
+ },
+ {
+  "id": 126,
+  "name": "Figma",
+  "url": "https://www.figma.com/",
+  "category": "frosted-mesh",
+  "textureType": "无限画布网格 + 鲜明色块",
+  "tone": "Light",
+  "region": "美国",
+  "description": "现代协作设计基石，将画布网格、游标交互与鲜明几何色块转化为极具活力的网页体验。"
+ },
+ {
+  "id": 127,
+  "name": "Godly Website",
+  "url": "https://godly.website/",
+  "category": "directories",
+  "textureType": "母库 · 1,000+ 顶级交互站",
+  "tone": "Dark",
+  "region": "全球",
+  "description": "目前质量最高的网页设计灵感库之一，支持按 Minimal、Texture、Typography 等标签精准检索。"
+ },
+ {
+  "id": 128,
+  "name": "Minimal Gallery",
+  "url": "https://minimal.gallery/",
+  "category": "directories",
+  "textureType": "母库 · 极简与纸感精选",
+  "tone": "Light",
+  "region": "全球",
+  "description": "专注极简主义与温润编辑风网站的策展库，最容易找到类似 claudemarketplaces.com 的高级质感。"
+ },
+ {
+  "id": 129,
+  "name": "Siteinspire",
+  "url": "https://www.siteinspire.com/",
+  "category": "directories",
+  "textureType": "母库 · 7,000+ 分类档案",
+  "tone": "Light",
+  "region": "英国",
+  "description": "老牌权威网页设计目录，拥有极其细致的多维风格标签，涵盖纸感、网格、建筑与出版物。"
+ },
+ {
+  "id": 130,
+  "name": "Awwwards Texture",
+  "url": "https://www.awwwards.com/websites/texture/",
+  "category": "directories",
+  "textureType": "母库 · 纹理专题直达",
+  "tone": "Light",
+  "region": "全球",
+  "description": "Awwwards 官方「纹理背景」专题聚合页，直接浏览数百个获奖级纸纹、噪点与材质网站。"
+ },
+ {
+  "id": 131,
+  "name": "Land-book",
+  "url": "https://land-book.com/",
+  "category": "directories",
+  "textureType": "母库 · 着陆页设计画廊",
+  "tone": "Light",
+  "region": "波兰",
+  "description": "每日更新的高质量 Landing Page 灵感库，极适合寻找现代 SaaS 点阵网格与渐变背景案例。"
+ },
+ {
+  "id": 132,
+  "name": "Curated Design",
+  "url": "https://www.curated.design/",
+  "category": "directories",
+  "textureType": "母库 · 精选审美目录",
+  "tone": "Light",
+  "region": "全球",
+  "description": "按风格与行业严格筛选的网页目录，收录了大量具有细腻微纹理与优雅排版的独立产品。"
+ },
+ {
+  "id": 133,
+  "name": "Lapa Ninja",
+  "url": "https://www.lapa.ninja/",
+  "category": "directories",
+  "textureType": "母库 · 6,000+ 落地页",
+  "tone": "Light",
+  "region": "全球",
+  "description": "体量庞大的着陆页灵感库，支持按颜色（如米白、深黑、暖橙）快速筛选同色调纹理网站。"
+ },
+ {
+  "id": 134,
+  "name": "One Page Love",
+  "url": "https://onepagelove.com/",
+  "category": "directories",
+  "textureType": "母库 · 单页设计精选",
+  "tone": "Light",
+  "region": "南非",
+  "description": "专注单页网站的设计画廊，收录了大量创意工作室、个人作品集与实验性纹理单页。"
+ },
+ {
+  "id": 135,
+  "name": "Httpster",
+  "url": "https://httpster.net/",
+  "category": "directories",
+  "textureType": "母库 · 先锋独立审美",
+  "tone": "Light",
+  "region": "澳大利亚",
+  "description": "品位独到的网页灵感策展站，偏爱富有个性、复古排版、纸感与独特背景肌理的网站。"
+ },
+ {
+  "id": 136,
+  "name": "Dark.design",
+  "url": "https://www.dark.design/",
+  "category": "directories",
+  "textureType": "母库 · 暗黑模式专场",
+  "tone": "Dark",
+  "region": "全球",
+  "description": "全球最纯粹的暗黑模式网页灵感库，集中展示碳纤网格、环境微光与深空着色器设计。"
+ },
+ {
+  "id": 137,
+  "name": "Refero Design",
+  "url": "https://refero.design/",
+  "category": "directories",
+  "textureType": "母库 · 真实产品界面库",
+  "tone": "Light",
+  "region": "全球",
+  "description": "收录数万张真实优秀网页与 SaaS 应用截图，可深入研究产品内部的微纹理与卡片层级。"
+ },
+ {
+  "id": 138,
+  "name": "Mobbin",
+  "url": "https://mobbin.com/",
+  "category": "directories",
+  "textureType": "母库 · UI/UX 交互百科",
+  "tone": "Light",
+  "region": "新加坡",
+  "description": "设计师必备的真实产品交互库，涵盖 Web 与移动端，方便系统拆解顶级产品的背景细节。"
+ },
+ {
+  "id": 139,
+  "name": "MaxiBestOf",
+  "url": "https://maxibestof.one/",
+  "category": "directories",
+  "textureType": "母库 · 每日网站与字体",
+  "tone": "Light",
+  "region": "法国",
+  "description": "法式审美的每日精选网站与字体灵感库，极具编辑部气质与瑞士网格美感。"
+ },
+ {
+  "id": 140,
+  "name": "Dead Simple Sites",
+  "url": "https://deadsimplesites.com/",
+  "category": "directories",
+  "textureType": "母库 · 极致简约网站",
+  "tone": "Light",
+  "region": "全球",
+  "description": "只收录极简、克制、零冗余的优秀网站，是寻找“少即是多”纸感与留白设计的宝藏库。"
+ },
+ {
+  "id": 141,
+  "name": "Savee.it",
+  "url": "https://savee.it/",
+  "category": "directories",
+  "textureType": "母库 · 视觉纹理情绪板",
+  "tone": "Light",
+  "region": "美国",
+  "description": "高质量视觉设计师社区，极适合搜集印刷纸纹、噪点渐变、材质摄影与排版情绪板。"
+ },
+ {
+  "id": 142,
+  "name": "Layers.to",
+  "url": "https://layers.to/",
+  "category": "directories",
+  "textureType": "母库 · 新一代设计师社区",
+  "tone": "Mixed",
+  "region": "全球",
+  "description": "比传统平台更纯粹的 UI/Web 设计展示社区，汇聚了大量最新的点阵、玻璃与微光实验。"
+ },
+ {
+  "id": 143,
+  "name": "SaaS Landing Page",
+  "url": "https://saaslandingpage.com/",
+  "category": "directories",
+  "textureType": "母库 · SaaS 落地页大全",
+  "tone": "Light",
+  "region": "全球",
+  "description": "专注科技与 SaaS 产品的落地页集合，系统呈现了当下最流行的技术网格与光晕背景趋势。"
+ },
+ {
+  "id": 144,
+  "name": "Subtle Patterns",
+  "url": "https://www.toptal.com/designers/subtlepatterns/",
+  "category": "directories",
+  "textureType": "母库 · 免费无缝纹理素材",
+  "tone": "Light",
+  "region": "全球",
+  "description": "最经典的免费无缝背景纹理库，提供数百款纸张、亚麻、点阵、噪点与几何平铺纹理。"
+ }
+]
