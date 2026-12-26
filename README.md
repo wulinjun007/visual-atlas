@@ -141,8 +141,11 @@ python3 scripts/build_data.py && python3 scripts/build_pages.py
 GitHub Pages 从 `main` 分支根目录直接发布。更新内容后推送即可：
 
 ```sh
-git add -A && git commit -m "content: ..." && git push
+git add -A && git commit -m "content: ..."
+scripts/push.sh push origin main
 ```
+
+> 如果本机全局 Git 配置把 `github.com` 重写到了镜像（`git remote -v` 显示 `ghfast.top`），直接 `git push` 可能失败；`scripts/push.sh` 会跳过全局配置并复用本仓库的 GitHub 凭据助手完成推送。
 
 ## 设计致谢与许可
 
